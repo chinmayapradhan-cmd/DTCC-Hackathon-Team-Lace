@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="utf-8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7K9S6RGTEK"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "G-7K9S6RGTEK", {"groups":"default","page_location":location.pathname + location.search + location.hash});</script>
+<meta name="description" content="Beneficial ownership information reporting requirements are now back in effect, with a new deadline of March 21, 2025, for most companies. Prior to March 21, 2025, FinCEN will assess its options for further modifying deadlines. For more information, see our website https://fincen.gov/boi." />
+<link rel="canonical" href="https://www.fincen.gov/boi" />
+<meta property="og:site_name" content="FinCEN.gov" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.fincen.gov/boi" />
+<meta property="og:title" content="FinCEN.gov" />
+<meta property="og:description" content="Beneficial ownership information reporting requirements are now back in effect, with a new deadline of March 21, 2025, for most companies. Prior to March 21, 2025, FinCEN will assess its options for further modifying deadlines. For more information, see our website https://fincen.gov/boi." />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/themes/custom/fincen/favicon.ico" type="image/vnd.microsoft.icon" />
+
+  <title>Beneficial Ownership Information Reporting | FinCEN.gov</title>
+  <link rel="stylesheet" media="all" href="/sites/default/files/css/css_qiW19ugSqUe-WM2WgLSI5XdSq2Zg6cDLJw_0ghYza2k.css?delta=0&amp;language=en&amp;theme=fincen&amp;include=eJxNiFsKgDAMwC5UVvBGnaujWDuxnY_bC4rgT0jCZ6jYjGXrK2niN2ESG9mwasukUEmVQmxAcufw3_gM_PLgBTM5wy58OD5MSytd-QYVUye6" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_vT8JwLkJXJXmEIZeEAXVQdogi2Uv6nuYAzWDSRXADWY.css?delta=1&amp;language=en&amp;theme=fincen&amp;include=eJxNiFsKgDAMwC5UVvBGnaujWDuxnY_bC4rgT0jCZ6jYjGXrK2niN2ESG9mwasukUEmVQmxAcufw3_gM_PLgBTM5wy58OD5MSytd-QYVUye6" />
+
+  <script src="/libraries/fontawesome/js/all.min.js?v=6.4.2" defer></script>
+<script src="/libraries/fontawesome/js/v4-shims.min.js?v=6.4.2" defer></script>
+<script src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=FinCEN&amp;siteplatform=Drupal&amp;sdor=assistance.fincen.gov&amp;pga4=G-7K9S6RGTEK" id="_fed_an_ua_tag" async></script>
+
+
+                              <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="NPLYJ-LHJA8-NDLXF-QZGTT-DGVDZ",function(){function e(){if(!r){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.appendChild(e),r=!0}}function t(e){r=!0;var n,t,a,i,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",i=(a.frameElement||a).style,i.width=0,i.height=0,i.border=0,i.display="none",o.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void 0;",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=14,window.BOOMR.url=n+"NPLYJ-LHJA8-NDLXF-QZGTT-DGVDZ";var i=document.currentScript||document.getElementsByTagName("script")[0],o=i.parentNode,r=!1,d=document.createElement("link");if(d.relList&&"function"==typeof d.relList.supports&&d.relList.supports("preload")&&"as"in d)window.BOOMR.snippetMethod="p",d.href=window.BOOMR.url,d.rel="preload",d.as="script",d.addEventListener("load",e),d.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!r)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.appendChild(d);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="einc3bix2t4be2m7fkfa-f-e33e9902c-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,o={"ak.v":"39","ak.cp":"1820345","ak.ai":parseInt("1211403",10),"ak.ol":"0","ak.cr":17,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"913d8fa0","ak.r":41745,"ak.a2":n,"ak.m":"","ak.n":"essl","ak.bpcip":"34.26.45.0","ak.cport":36346,"ak.gh":"23.220.104.24","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1772038794","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==ckT+ZmZGJbzhk9MTCS8l42d5bHyVEyAqClj2Ih65s/JFA9Kqm+e6RUDC6NWe/sMz11aNxz91Lh+W/ksysVdbKVxU0J2Q933tAWxniV/2R7WWIOOCyv8/IGnNqbj4mKT3wq5qJVSnkrcSSR37A7wTDWKoKyFIv5u+e5X0Fq5oEuDq4PHs+mFcIQCfr2jNCT+sgeuXe3k8MXD5+xnLC0iIyLfhQyU6Fk9qAiEkpciCJM6yqTBQT5YtRdJVJNb/jVLWcAF+Vir8GKwcBUEeLz/pemLi4HJVgaZjshEA3BHdT8rcZ2YgGv8gQU9+Xee8flHc5FUmtw7hTtflB/pdAysWrYFTmDj0aWrdSvEvgGkw9KF+yAkRJFOuvNFDJRse4WhPL+StYx1PfsaMVnG3/mnr18eve+UG7ZKzBUoxA28mURI=","ak.pv":"34","ak.dpoabenc":"","ak.tf":i};if(""!==t)o["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))o["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(o)},rv:function(){var e=["ak.bpcip","ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:o,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body class="path-node page-node-type-site-page">
+<a href="#main-content" class="usa-sr-only visually-hidden focusable skip-link">
+  Skip to main content
+</a>
+
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+  <div class="usa-banner">
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img class="usa-banner__header-flag" src="/libraries/uswds/dist/img/us_flag_small.png" alt="U.S. flag">
+        </div>
+        <div class="grid-col-fill tablet:grid-col-auto">
+          <p class="usa-banner__header-text">An official website of the United States government</p>
+          <p class="usa-banner__header-action" aria-hidden="true">Here’s how you know</p>
+        </div>
+        <button class="usa-accordion__button usa-banner__button"
+          aria-expanded="false" aria-controls="gov-banner">
+          <span class="usa-banner__button-text">Here’s how you know</span>
+        </button>
+      </div>
+    </header>
+    <div class="usa-banner__content usa-accordion__content" id="gov-banner" hidden>
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/libraries/uswds/dist/img/icon-dot-gov.svg" alt="Dot gov">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>The .gov means it’s official.</strong>
+            </p>
+            <p>
+              Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site.
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/libraries/uswds/dist/img/icon-https.svg" alt="Https">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>The site is secure.</strong>
+            </p>
+            <p>
+              The <strong>https://</strong> ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="usa-overlay"></div>
+
+
+
+<header class="treas-header" role="banner">
+      <div class="treas-header__wrap">
+    <div class="region region-header">
+  <div id="block-fincen-sitebranding" class="block block-system block-system-branding-block">
+  
+    
+    <div id="treas-logo-title">
+    <a href="/" title="Home" rel="home" class="navbar-brand d-flex align-items-center treas-header__title">
+              <img src="/themes/custom/fincen/logo.png" aria-label="FinCEN Seal" alt="FinCEN Seal" class="treas-header__logo"/>
+              <span class="treas-header__name">Financial Crimes Enforcement Network</span>
+          </a>
+  </div>
+</div>
+
+    <button class="usa-menu-btn" type="button">
+      <svg class="usa-icon" aria-hidden="true" focusable="false" role="img">
+        <use xlink:href="/libraries/uswds/dist/img/sprite.svg#menu"></use>
+      </svg>
+      <span class="sr-only">Menu</span>
+    </button>
+</div>
+
+  </div>
+</header>
+<div class="treas-main-nav usa-nav">
+  <div class="grid-container">
+    <div class="grid-row">
+      <div class="grid-col">
+        <button class="usa-nav__close">
+          <img src="/themes/custom/gallatin2/img/close-white.svg" alt="close" />
+        </button>
+      </div>
+    </div>
+    <nav class="grid-row" role="navigation">
+
+             <div class="grid-col-12">
+        
+  
+  
+          <ul class="usa-nav__primary treas-main-nav__list usa-accordion">
+
+    
+          <li class="usa-nav__primary-item treas-main-nav__list-item  ">
+
+                  <button class="usa-accordion__button usa-nav__link treas-main-nav__link" aria-expanded="false" aria-controls="megamenu-1">
+            <span>About FinCEN</span>
+          </button>
+        
+                    
+  
+          <ul id="megamenu-1" class="usa-nav__submenu " hidden>
+
+          
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen" class="">
+            <span>About FinCEN</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen/mission" class="">
+            <span>Mission</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen/what-we-do" class="">
+            <span>What We Do</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen/insignia" class="">
+            <span>Insignia</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen/equal-employment-opportunity" class="">
+            <span>EEO</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen/contract-opportunities" class="">
+            <span>Contract Opportunities</span>
+          </a>
+        
+      </li>
+            </ul>
+  
+        
+      </li>
+          <li class="usa-nav__primary-item treas-main-nav__list-item  ">
+
+                  <button class="usa-accordion__button usa-nav__link treas-main-nav__link usa-current active" aria-expanded="false" aria-controls="megamenu-2">
+            <span>Resources</span>
+          </button>
+        
+                    
+  
+          <ul id="megamenu-2" class="usa-nav__submenu " hidden>
+
+          
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources" class="">
+            <span>Resources</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/advisoriesbulletinsfact-sheets" class="">
+            <span>Alerts/Advisories/Notices/ Bulletins/Fact Sheets</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/filing-information" class="">
+            <span>Bank Secrecy Act Filing Information</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/boi" class="usa-current active">
+            <span>Beneficial Ownership Information Reporting</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/financial-trend-analyses" class="">
+            <span>Financial Trend Analyses</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/financial-institutions" class="">
+            <span>Financial Institutions</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/fincen-exchange" class="">
+            <span>FinCEN Exchange</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/innovation" class="">
+            <span>Innovation</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/international-programs" class="">
+            <span>International</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/law-enforcement" class="">
+            <span>Law Enforcement</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/fincen-combats-ransomware" class="">
+            <span>Ransomware</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/rre" class="">
+            <span>Residential Real Estate Reporting</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/suspicious-activity-report-sar-advisory-key-terms" class="">
+            <span>Suspicious Activity Report (SAR)</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/scams" class="">
+            <span>Scams</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/fincens-legal-authorities" class="">
+            <span>Statutes and Regulations</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/whistleblower-program" class="">
+            <span>Whistleblower Program</span>
+          </a>
+        
+      </li>
+            </ul>
+  
+        
+      </li>
+          <li class="usa-nav__primary-item treas-main-nav__list-item  ">
+
+        
+                  <a href="/resources/advisoriesbulletinsfact-sheets/advisories" class="usa-nav__link treas-main-nav__link ">
+            <span>Advisories</span>
+          </a>
+        
+      </li>
+          <li class="usa-nav__primary-item treas-main-nav__list-item  ">
+
+                  <button class="usa-accordion__button usa-nav__link treas-main-nav__link" aria-expanded="false" aria-controls="megamenu-4">
+            <span>News</span>
+          </button>
+        
+                    
+  
+          <ul id="megamenu-4" class="usa-nav__submenu " hidden>
+
+          
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news" class="">
+            <span>News</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/press-releases" class="">
+            <span>Press Releases</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/readouts" class="">
+            <span>Readouts</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/speeches" class="">
+            <span>Speeches</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/testimony" class="">
+            <span>Testimony</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/enforcement-actions" class="">
+            <span>Enforcement Actions</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/sar-technical-bulletins" class="">
+            <span>SAR Technical Bulletins</span>
+          </a>
+        
+      </li>
+            </ul>
+  
+        
+      </li>
+              <li class="treas-main-nav__list-item treas-search-nav desktop:order-last order-first">
+        <button class="usa-accordion__button search-btn treas-main-nav__link" aria-expanded="false" aria-controls="megamenu-search">
+          <span>Search</span>
+        </button>
+      </li>
+        </ul>
+  
+
+
+
+
+       </div>
+      
+          </nav>
+  </div>
+</div>
+<div class="treas-search-menu grid-container" id="megamenu-search" hidden>
+      <div class="grid-row">
+      <div class="grid-col">
+        <div class="treas-search-menu__component">
+          <div class="region region-search-menu">
+  <div id="block-fincen-searchgovblock" class="block block-searchgov-drupal block-searchgov-block">
+  
+    
+      <div class="content">
+      
+        <form id="search_form" action="https://search.usa.gov/search" accept-charset="UTF-8" method="get"><input name="utf8" type="hidden" value="✓" />
+
+           <input type="hidden" name="affiliate" id="affiliate" value="fincen" />
+           <label for="query">Enter Search Term(s):</label>
+           <input type="text" name="query" id="query" autocomplete="off" placeholder="Enter keywords" class="usagov-search-autocomplete" />
+           <input type="submit" name="commit" value="Search" data-disable-with="Search" />
+        </form>
+    </div>
+  </div>
+
+</div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="treas-alert">
+    
+  </div>
+
+
+  <div class="region region-breadcrumb">
+  <div id="block-fincen-breadcrumbs" class="block block-system block-system-breadcrumb-block">
+  
+    
+      <div class="content">
+      <div class="treas-breadcrumb">
+  <div class="grid-container">
+    <div class="grid-row">
+      <div class="grid-col">
+        <nav aria-label="breadcrumb" class="treas-breadcrumb__nav">
+          <h2 id="system-breadcrumb" class="visually-hidden">Breadcrumb</h2>
+          <ol class="treas-breadcrumb__list">
+                      <li class="treas-breadcrumb__item" title="Home">
+                              <a href="/" class="treas-breadcrumb__link">Home</a>
+                          </li>
+                      <li class="treas-breadcrumb__item" title="Beneficial Ownership Informat...">
+                              Beneficial Ownership Informat...
+                          </li>
+                    </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+
+</div>
+
+
+<main class="usa-section" id="content">
+  <div class="grid-container">
+      <div class="grid-row grid-gap">
+        <div class="grid-col-12">
+          <div data-drupal-messages-fallback class="hidden"></div>
+
+
+
+          
+        </div>
+      </div>
+
+    <div class="grid-row desktop:grid-gap-5 grid-gap">
+
+      <div id="main-content" class="region-content grid-col desktop:order-1">
+              
+  <h1 class="margin-0"><span class="treas-page-title">Beneficial Ownership Information Reporting</span></h1>
+
+
+<div id="block-fincen-mainpagecontent" class="block block-system block-system-main-block">
+  
+    
+      <div class="content">
+      <article>
+
+  
+    
+
+  
+  <div>
+    <div class="clearfix row bs-2col">
+  
+
+  
+    <div class="col-sm-10 bs-region bs-region--right">
+    <div class="block block-layout-builder block-field-blocknodesite-pagebody">
+  
+    
+      <div class="content">
+      
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div><img class="header-image" src="/system/files/shared/BOI_Logo_Header.png" alt="BOI Hero Banner" width="612" height="75" title="BOI Hero Banner" loading="lazy"></div><div class="usa-alert usa-alert--info usa-alert--slim margin-top-3"><div class="usa-alert__body"><p class="usa-alert__text"><strong class="text-secondary-dark">ALERT [Updated March 26, 2025]:</strong><br>All entities created in the United States — including those previously known as “domestic reporting companies” — and their beneficial owners are now exempt from the requirement to report beneficial ownership information (BOI) to FinCEN. Existing foreign companies that must report their beneficial ownership information have at least an additional 30 days from March 26, 2025—until April 25, 2025, for most companies—to do so. For more information, see <a href="/news/news-releases/fincen-removes-beneficial-ownership-reporting-requirements-us-companies-and-us">press release</a> and <a href="#alert-1">alert</a>.</p></div></div><div class="tablet:display-flex column-gap margin-top-5"><div class="fincen-accent-card fincen-accent-card--primary tablet:grid-col-6"><div class="fincen-accent-card--title">Prepare</div><div class="margin-top-2"><a class="fincen-accent-card--action" href="/boi-faqs#B_1" aria-label="See more of How do I file?">How do I file?</a></div><div class="margin-top-2"><a class="fincen-accent-card--action" href="/boi-faqs#C_2" aria-label="See more of Do I qualify for an exemption?">Do I qualify for an exemption?</a></div><div class="margin-top-2"><a class="fincen-accent-card--action" href="/boi-faqs#M_3" aria-label="See more of How do I get a FinCEN ID?">How do I get a FinCEN ID?</a></div></div><div class="fincen-accent-card fincen-accent-card--secondary tablet:grid-col-6"><div class="fincen-accent-card--title">File</div><div class="margin-top-2"><a class="fincen-accent-card--action ext" href="https://boiefiling.fincen.gov/" aria-label="File a report using the BOI E-Filing System" data-extlink target="_blank" rel="noopener noreferrer" title="(opens in a new window)">File a report using the BOI E-Filing System</a></div><div class="margin-top-2"><a class="fincen-accent-card--action ext" href="https://fincenid.fincen.gov" aria-label="Create a FinCEN ID (optional)." data-extlink target="_blank" rel="noopener noreferrer" title="(opens in a new window)">Create a FinCEN ID (optional)</a></div></div></div><div class="usa-accordion usa-accordion--bordered margin-top-5"><!-- Accordion 1 --><h4 class="usa-accordion__heading"><button class="usa-accordion__button display-flex column-gap-1" type="button" aria-expanded="false" aria-controls="alert-1">
+                                                                                                                                                                                                                                      <img class="boi-img-alert width-3 height-3" src="/system/files/shared/Red_Alert_Icon-1.png" alt="Red Alert" title="Red Alert"><span>Alert: FinCEN Removes Beneficial Ownership Reporting Requirements for U.S. Companies and U.S. Persons, Sets New Deadlines for Foreign Companies</span>
+                                                                                                                                                                                                                                    </button></h4><div class="usa-accordion__content" id="alert-1"><p>On March 21, 2025, the Financial Crimes Enforcement Network (FinCEN) <a href="/news/news-releases/fincen-removes-beneficial-ownership-reporting-requirements-us-companies-and-us">announced</a> that, consistent with the Department of the Treasury’s March 2, 2025, <a href="https://home.treasury.gov/news/press-releases/sb0038">announcement</a> it was issuing an <a href="/resources/statutes-regulations/federal-register-notices/beneficial-ownership-information-3">interim final rule</a> that removes the requirement for U.S. companies and U.S. persons to report beneficial ownership information (BOI) to FinCEN under the Corporate Transparency Act. FinCEN published this interim final rule on March 26, 2025.</p><p>In the interim final rule, FinCEN revises the regulatory definition of “reporting company” to mean only those entities that are formed under the law of a foreign country and that have registered to do business in any U.S. State or Tribal jurisdiction by the filing of a document with a secretary of state or similar office (formerly known as “foreign reporting companies”). FinCEN also exempts entities previously known as “domestic reporting companies” from BOI reporting requirements. Thus, through this interim final rule, all entities created in the United States — including those previously known as “domestic reporting companies” — and their beneficial owners will be exempt from the requirement to report BOI to FinCEN.</p><p>However, foreign entities that meet the new definition of a “reporting company” and do not qualify for an exemption from the reporting requirements must report their BOI to FinCEN under new deadlines. These foreign entities will not be required to report any U.S. persons as beneficial owners, and U.S. persons will not be required to report BOI with respect to any such entity for which they are a beneficial owner.</p><p>The following deadlines apply for foreign entities that are reporting companies:</p><ul><li>Reporting companies registered to do business in the United States before March 26, 2025, must file BOI reports by April 25, 2025.</li><li>Reporting companies registered to do business in the United States on or after March 26, 2025, have 30 calendar days to file an initial BOI report after receiving notice that their registration is effective.</li></ul><p>In accord with its prior notices and the Department of the Treasury’s March 2, 2025, announcement, FinCEN is applying all exemptions and deadline extensions in the interim final rule as of March 21, 2025, and will further not enforce any beneficial ownership reporting penalties or fines against U.S. citizens or domestic reporting companies or their beneficial owners.</p></div><!-- Accordion 2 --><h4 class="usa-accordion__heading"><button class="usa-accordion__button display-flex column-gap-1" type="button" aria-expanded="false" aria-controls="alert-2">
+                                                                                                                                                                                                                                  <img class="boi-img-alert width-3 height-3" src="/system/files/shared/Red_Alert_Icon-1.png" alt="Red Alert" title="Red Alert"><span>Alert: FinCEN has issued five Notices extending the filing deadlines to submit BOI reports for certain reporting companies in response to Hurricane Milton, Hurricane Helene, Hurricane Debby, Hurricane Beryl, and Hurricane Francine.</span>
+                                                                                                                                                                                                                                </button></h4><div class="usa-accordion__content" id="alert-2"><p>As further explained in the Notices, to qualify, a reporting company must have a BOI reporting deadline falling within the period beginning one day before the date the specified disaster began—as indicated by the Federal Emergency Management Agency (FEMA)—and ending 90 days after that date. (Where multiple disasters with different starting dates are related to the same storm, FinCEN used the earliest of these dates.) A reporting company also must be located in an area that is designated both by FEMA as qualifying for individual or public assistance and by the Internal Revenue Service as eligible for tax filing relief. Please refer to the applicable Notice for specific information.</p><ul><li><a href="/system/files/shared/FinCEN-BOI-Notice-Beryl-508FINAL.pdf">NOTICE: FinCEN Provides BOI Reporting Relief to Victims of Hurricane Beryl</a></li><li><a href="/system/files/shared/FinCEN-BOI-Notice-Debby-508FINAL.pdf">NOTICE: FinCEN Provides BOI Reporting Relief to Victims of Hurricane Debby</a></li><li><a href="/system/files/shared/FinCEN-BOI-Notice-Francine-508FINAL.pdf">NOTICE: FinCEN Provides BOI Reporting Relief to Victims of Hurricane Francine</a></li><li><a href="/system/files/shared/FinCEN-BOI-Notice-Helene-508FINAL.pdf">NOTICE: FinCEN Provides BOI Reporting Relief to Victims of Hurricane Helene</a></li><li><a href="/system/files/shared/FinCEN-BOI-Notice-Milton-508FINAL.pdf">NOTICE: FinCEN Provides BOI Reporting Relief to Victims of Hurricane Milton</a></li></ul><p><em>All entities created in the United States — including those previously known as “domestic reporting companies” — and their beneficial owners are now exempt from the requirement to report beneficial ownership information (BOI) to the Financial Crimes Enforcement Network (FinCEN) under the Corporate Transparency Act (CTA).</em></p><p><em>FinCEN published an interim final rule on March 26, 2025, that revised the definition of “reporting company” in its regulations implementing the CTA to mean only those entities formed under the law of a foreign country that have registered to do business in any U.S. State or tribal jurisdiction by the filing of a document with a secretary of state or similar office (formerly known as “foreign reporting companies”). FinCEN also formally exempted entities previously known as “domestic reporting companies” from the CTA’s reporting requirements.</em></p><p><em>Reporting companies now also do not need to report the BOI of any U.S. persons, and U.S. persons are exempt from having to provide BOI with respect to any reporting company for which they are a beneficial owner.</em></p><p><em>Foreign entities that meet the new definition of a “reporting company” and do not qualify for an exemption from the reporting requirements are required to file with FinCEN under new deadlines:</em></p><ul><li><em>Reporting companies registered to do business in the United States before March 26, 2025, must file BOI reports by April 25, 2025.</em></li><li><em>Reporting companies registered to do business in the United States on or after March 26, 2025, have 30 calendar days to file an initial BOI report after receiving notice that their registration is effective.</em></li></ul><p><em>The guidance issued below has not yet been fully updated to account for this new interim final rule. Thus, any guidance here indicating that U.S companies, or their beneficial owners, must report BOI to FinCEN; that BOI must be reported for U.S. persons; or that reporting companies must report BOI before April 25, 2025, should be disregarded.</em></p></div><!-- Accordion 3 --><h4 class="usa-accordion__heading"><button class="usa-accordion__button display-flex column-gap-1" type="button" aria-expanded="false" aria-controls="alert-3">
+                                                                                                                                                                                                                                  <img class="boi-img-alert width-3 height-3" src="/system/files/shared/Red_Alert_Icon-1.png" alt="Red Alert" title="Red Alert"><span>Alert: FinCEN has learned of fraudulent attempts to solicit information from individuals and entities who may be subject to reporting requirements under the Corporate Transparency Act.</span>
+                                                                                                                                                                                                                                </button></h4><div class="usa-accordion__content" id="alert-3"><p>These fraudulent scams may include:</p><ul><li>Correspondence that references a “Form 4022” or “Form 5102” is fraudulent. FinCEN does not have a “Form 4022” or a “Form 5102.” Do not send BOI to anyone by completing these forms.</li><li>Correspondence or other documents referencing a “US Business Regulations Dept.” This correspondence is fraudulent; there is no government entity by this name.</li></ul><p>Please be on the lookout for anything that may indicate correspondence you receive is fraudulent. For example, be cautious of any of the following:</p><ul><li>Correspondence requesting payment. There is NO fee to file BOI directly with FinCEN. FinCEN does NOT send correspondence requesting payment to file BOI. Do not send money in response to any mailing regarding filing your beneficial ownership information report that claims to be from FinCEN or another government agency.</li><li>Correspondence that asks the recipient to click on a suspicious URL or to scan a suspicious QR code. Those e-mails or letters could be fraudulent. Do not click any suspicious links or attachments or scan any suspicious QR codes.</li><li>Correspondence regarding penalties. FinCEN does NOT send initial correspondence regarding CTA penalties via e-mail or over the phone. Do not submit payments via phone, mail, or websites as requests/directions to do so are fraudulent.</li></ul><p>Use caution when you receive correspondence from an unknown party. Verify the sender. Never give personal information, including regarding beneficial ownership to anyone unless you trust the other party.</p><p>FinCEN issued a public alert on December 18, 2024, to raise awareness of fraud schemes abusing FinCEN’s name, insignia, and authorities for financial gain—including scams that exploit beneficial ownership reporting. Learn more about these schemes and where to report them <a href="/system/files/2024-12/Alert-FinCEN-Scams-FINAL508.pdf">here</a>.</p></div><!-- Accordion 4 --><h4 class="usa-accordion__heading"><button class="usa-accordion__button display-flex column-gap-1" type="button" aria-expanded="false" aria-controls="alert-4">
+                                                                                                                                                                                                                                  <img class="boi-img-alert width-3 height-3" src="/system/files/shared/Red_Alert_Icon-1.png" alt="Red Alert" title="Red Alert"><span>Alert: Ongoing Litigation – <em>National Small Business United v. Yellen,</em> No. 5:22-cv-01448 (N.D. Ala.) [Updated February 19, 2025]</span>
+                                                                                                                                                                                                                                </button></h4><div class="usa-accordion__content" id="alert-4"><p>On March 1, 2024, in the case of National Small Business United v. Yellen, No. 5:22-cv-01448 (N.D. Ala.), a federal district court in the Northern District of Alabama, Northeastern Division, entered a final declaratory judgment, concluding that the Corporate Transparency Act exceeds the Constitution’s limits on Congress’s power and enjoining the Department of the Treasury and FinCEN from enforcing the Corporate Transparency Act against the plaintiffs. The Department of Justice, on behalf of the Department of the Treasury, filed a Notice of Appeal on March 11, 2024.</p><p>FinCEN is complying with the court’s order and will continue to comply with the court’s order for as long as it remains in effect. As a result, the government is not currently enforcing the Corporate Transparency Act against the plaintiffs in that action: Isaac Winkles, reporting companies for which Isaac Winkles is the beneficial owner or applicant, the National Small Business Association, and members of the National Small Business Association (as of March 1, 2024). Those individuals and entities are not required to report beneficial ownership information to FinCEN at this time.</p></div></div><div class="grid-row grid-gap-4 margin-top-5"><div class="grid-col tablet:display-flex column-gap"><a class="fincen-banner-card fincen-banner-card--icon-top fincen-banner-card--tertiary" href="/system/files/shared/BOI-Informational-Brochure-April-2024.pdf" aria-label="Read more of Brochure Introduction to BOI Reporting" target="_blank"><span class="fincen-banner-card__icon"><img src="/themes/custom/fincen/img/document-full-icon.svg" alt="Document icon" width="41" height="53" loading="lazy"></span><span class="fincen-banner-card__text">Brochure Introduction to BOI Reporting</span></a> <a class="fincen-banner-card fincen-banner-card--icon-top" href="/system/files/shared/BOI-Notice-to-Customers-508FINAL.pdf" target="_blank" aria-label="BOI Notice to Customers Reference Guide"><span class="fincen-banner-card__icon"><img src="/themes/custom/fincen/img/document-stack-icon.svg" alt="Document stack icon" width="46" height="53" loading="lazy"></span><span class="fincen-banner-card__text">BOI Notice to Customers Reference Guide</span></a></div></div><!--<div>
+    <a href="/anti-money-laundering-act-2020"><i class="fa-solid fa-coins">&nbsp;</i></a><a class="fincen-banner-card fincen-banner-card--secondary" href="/anti-money-laundering-act-2020">&nbsp;<span class="fincen-banner-card__text">AML Act of 2020 Information</span>&nbsp;</a>
+</div>--></div>
+			
+    </div>
+  </div>
+<div class="block block-block-content block-block-content2fbe5235-c7dc-4d52-8619-8276fc5b5605">
+  
+    
+      <div class="content">
+      
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div><a class="fincen-banner-card fincen-banner-card--primary fincen-banner-card--icon-top" href="https://oig.treasury.gov/" target="_blank"><span class="fincen-banner-card__icon"><img src="/themes/custom/fincen/img/email-icon.svg" alt="Email icon" width="36" height="23" loading="lazy"></span><span class="fincen-banner-card__text">For concerns related to the implementation of the Corporate Transparency Act, please contact the Office of the Inspector General</span></a></div></div>
+			
+    </div>
+  </div>
+
+  </div>
+  
+</div>
+
+  </div>
+
+</article>
+
+    </div>
+  </div>
+
+
+      </div>
+
+            <aside class="desktop:grid-col-3 desktop:order-0 desktop:margin-top-0 margin-top-3">
+              <div class="views-element-container block block-views block-views-blockcontent-type-site-page-sidebar-block" id="block-fincen-views-block-content-type-site-page-sidebar-block">
+  
+    
+      <div class="content">
+      <div><div class="js-view-dom-id-d51f0ed774f8b3f1e21e632dd4596f16ab4bfcd9718cf3570b499f0ff664b32c">
+  
+  
+  
+
+  
+  
+  
+
+      <div class="views-row"><div class="views-field views-field-field-content-sidebar fincen-sidebar-callout"><div class="field-content">
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="fincen-accent-card fincen-accent-card--primary"><div><a class="fincen-accent-card--action" href="/boi/small-business-resources">Small Business Resources</a></div><div><a class="fincen-accent-card--action" href="/boi/Reference-Materials">Reference Materials</a></div><div><a class="fincen-accent-card--action" href="/boi/newsroom">BOI Newsroom</a></div></div></div>
+			</div></div></div>
+    <div class="views-row"><div class="views-field views-field-field-content-sidebar fincen-sidebar-callout"><div class="field-content">
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div><a class="fincen-banner-card fincen-banner-card--icon-top fincen-banner-card--secondary" href="/boi-faqs" aria-label="See more of FAQs"><span class="fincen-banner-card__icon"><img src="/themes/custom/fincen/img/question-icon.svg" alt="question mark icon" width="41" height="41" loading="lazy"></span><span class="fincen-banner-card__text">Visit our FAQs for more information</span></a></div></div>
+			</div></div></div>
+    <div class="views-row"><div class="views-field views-field-field-content-sidebar fincen-sidebar-callout"><div class="field-content">
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div><a class="fincen-banner-card fincen-banner-card--tertiary fincen-banner-card--icon-top" href="https://service.govdelivery.com/accounts/USFINCEN/subscriber/new" target="_blank" rel="noopener noreferrer" title="(opens in a new window)"><span class="fincen-banner-card__icon"><img src="/themes/custom/fincen/img/paper-airplane-icon.svg" alt="paper airplane icon" width="38" height="37" loading="lazy"></span><span class="fincen-banner-card__text">Subscribe to FinCEN News Updates</span></a></div></div>
+			</div></div></div>
+    <div class="views-row"><div class="views-field views-field-field-content-sidebar fincen-sidebar-callout"><div class="field-content">
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div><a class="fincen-banner-card fincen-banner-card--icon-top" href="/contact"><span class="fincen-banner-card__icon"><img src="/themes/custom/fincen/img/email-icon-alt.svg" alt="email icon" width="36" height="23" loading="lazy"></span><span class="fincen-banner-card__text">Contact FinCEN for BOI Questions</span></a></div></div>
+			</div></div></div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+
+
+        </aside>
+      
+
+          
+        </div>
+      </div>
+
+    </main>
+
+
+<footer class="usa-footer usa-footer--medium" role="contentinfo">
+    <div class="usa-footer__primary-section">
+      <div class="grid-container">
+        <div class="grid-row grid-gap">
+                  <div class="tablet:grid-col-2">
+            <div class="region region-footer-left">
+  <div id="block-fincen-fincenlogo" class="block block-block-content block-block-content7de02cee-9d19-4eaf-b9e8-09e78d3d0769">
+  
+    
+      <div class="content">
+      
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="footer-logo"><span><img src="/themes/custom/fincen/logo.png" alt="Financial Crimes Enforcement Network seal" width="400" height="400" loading="lazy"></span></div></div>
+			
+    </div>
+  </div>
+
+</div>
+
+          </div>
+                          <div class="margin-left-auto tablet:grid-col-10">
+            <div class="region region-footer-right">
+  <div id="block-fincen-additionalfooterlinks" class="block block-block-content block-block-content3dffd735-ca66-4048-bb21-1350ad4b7564">
+  
+    
+      <div class="content">
+      
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><style type="text/css">.icons-footer {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+.icons-footer a {
+    display: block;
+}
+.icon-footer-sm {
+    width: 35px;
+    height: 35px;
+    margin: 0 5px;
+}
+</style><div class="col-xl-9 col-lg-9 col-md-9 col-xl-offset-3 col-lg-offset-3 col-md-offset-3" id="additional-footer-links"><p><a href="/contact">Contact</a> • <a href="https://service.govdelivery.com/accounts/USFINCEN/subscriber/new">Subscribe to FinCEN News Updates</a></p><p><a href="/careers/careers-fincen">Careers</a> • <a href="/freedom-information-act-foia-and-guide-accessing-fincen-information">Freedom of Information Act (FOIA)</a> • <a href="/site-policies-and-notices">Site Policies and Notices</a></p><p><a href="https://www.treasury.gov/">Treasury.gov</a> • <a href="https://www.irs.gov/">IRS.gov</a> • <a href="https://www.regulations.gov/">Regulations.gov</a> • <a href="https://www.usa.gov/">USA.gov</a> • <a href="https://vote.gov/">Vote.gov</a></p><div class="icons-footer" aria-label="Social Media Footer Icons" role="img"><a href="https://www.facebook.com/fincentreasury" rel="noopener nofollow"><img class="icon-footer-sm" src="/system/files/shared/facebook.svg" alt="Facebook Icon" width="40" height="40" loading="lazy"></a><a href="https://www.linkedin.com/company/fincen" rel="noopener nofollow"><img class="icon-footer-sm" src="/system/files/shared/linkedin.svg" alt="Linkedin Icon" width="40" height="40" loading="lazy"></a><a href="https://twitter.com/FinCENnews" rel="noopener nofollow"><img class="icon-footer-sm" src="/system/files/shared/x.svg" alt="X Icon" width="150" height="150" loading="lazy"></a></div></div></div>
+			
+    </div>
+  </div>
+
+</div>
+
+          </div>
+                </div>
+      </div>
+    </div>
+  </footer>
+
+  </div>
+
+
+<script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/19407","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"google_analytics":{"account":"G-7K9S6RGTEK","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackUrlFragments":true},"data":{"extlink":{"extTarget":true,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":false,"extNofollow":false,"extTitleNoOverride":true,"extNoreferrer":true,"extFollowNoOverride":false,"extClass":"ext","extLabel":"(link is external)","extImgClass":false,"extSubdomains":true,"extExclude":"(.\\.gov|.mil)","extInclude":"","extCssExclude":"","extCssInclude":".usa-banner .treas-mini-banner .usa-nav .main-content .usa-footer","extCssExplicit":"","extAlert":true,"extAlertText":"You are going to a web site that FinCEN does not control and whose privacy policies may differ.","extHideIcons":false,"mailtoClass":"mailto","telClass":"0","mailtoLabel":"(link sends email)","telLabel":"(link is a phone number)","extUseFontAwesome":true,"extIconPlacement":"append","extPreventOrphan":false,"extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":[],"extExcludeNoreferrer":""}},"user":{"uid":0,"permissionsHash":"c0044724860903b85303c4a562af58de246a06d4e6349b3b5bc0f6cef5dca827"}}</script>
+<script src="/sites/default/files/js/js_wfxvqTMjvFuGODhOSsdV9SAkuivYOVgAHO1Be-FZsDs.js?scope=footer&amp;delta=0&amp;language=en&amp;theme=fincen&amp;include=eJx9ikEOAkEIBD9EhsQPbXCGQSILRthVf-_Bi9Horauq-V6mfsZx3S5kjV8IU72zo1gcyWCGF904Y2V82y13-ddannQFITMq9QNSJleCRIjxQk72KO2JnwK2nDwk9uXr-rO0PvwJPRNQ7Q"></script>
+
+</body>
+</html>

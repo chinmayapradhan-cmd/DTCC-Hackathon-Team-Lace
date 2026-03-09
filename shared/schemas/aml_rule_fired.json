@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AML_RULE_FIRED",
+  "description": "Emitted when an AML rule evaluates to a positive match on transaction data.",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp", "actor", "customer_id", "correlation_id", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "type": "string", "const": "AML_RULE_FIRED" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "customer_id": { "type": "integer" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "payload": {
+      "type": "object",
+      "required": ["rule_id", "rule_name", "rule_version", "typology", "severity", "matched_transactions"],
+      "properties": {
+        "rule_id": { "type": "integer" },
+        "rule_name": { "type": "string" },
+        "rule_version": { "type": "string" },
+        "typology": { "type": "string" },
+        "severity": { "type": "string", "enum": ["low", "medium", "high", "critical"] },
+        "matched_transactions": {
+          "type": "array",
+          "items": { "type": "integer" }
+        },
+        "evidence": { "type": "object" }
+      }
+    }
+  }
+}

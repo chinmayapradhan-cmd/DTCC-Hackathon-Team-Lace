@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CASE_ACTION_TAKEN",
+  "description": "Emitted when an action is taken on an open case (note added, escalation, etc.).",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp", "actor", "customer_id", "correlation_id", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "type": "string", "const": "CASE_ACTION_TAKEN" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "customer_id": { "type": "integer" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "payload": {
+      "type": "object",
+      "required": ["case_id", "action_type"],
+      "properties": {
+        "case_id": { "type": "integer" },
+        "action_type": { "type": "string", "enum": ["NOTE_ADDED", "ESCALATED", "ASSIGNED", "STATUS_CHANGE", "EVIDENCE_ATTACHED"] },
+        "previous_status": { "type": "string" },
+        "new_status": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

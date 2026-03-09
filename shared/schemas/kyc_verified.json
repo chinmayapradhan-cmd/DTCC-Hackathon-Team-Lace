@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "KYC_VERIFIED",
+  "description": "Emitted when a customer passes all KYC checks and is marked VERIFIED.",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp", "actor", "customer_id", "correlation_id", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "type": "string", "const": "KYC_VERIFIED" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "customer_id": { "type": "integer" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "payload": {
+      "type": "object",
+      "required": ["risk_score", "checks_passed", "rules_applied"],
+      "properties": {
+        "risk_score": { "type": "number" },
+        "checks_passed": { "type": "integer" },
+        "checks_total": { "type": "integer" },
+        "rules_applied": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "rule_name": { "type": "string" },
+              "rule_version": { "type": "string" },
+              "result": { "type": "string" }
+            }
+          }
+        },
+        "documents_verified": {
+          "type": "array",
+          "items": { "type": "integer" }
+        }
+      }
+    }
+  }
+}

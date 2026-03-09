@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "KYC_REFRESH_TRIGGERED",
+  "description": "Emitted when a periodic or manual KYC re-check is triggered for a customer.",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp", "actor", "customer_id", "correlation_id", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "type": "string", "const": "KYC_REFRESH_TRIGGERED" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "customer_id": { "type": "integer" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "payload": {
+      "type": "object",
+      "required": ["trigger_reason", "previous_status"],
+      "properties": {
+        "trigger_reason": { "type": "string", "enum": ["PERIODIC", "MANUAL", "RULE_CHANGE", "REG_UPDATE"] },
+        "previous_status": { "type": "string" },
+        "previous_risk_score": { "type": "number" },
+        "last_verified_at": { "type": "string", "format": "date-time" }
+      }
+    }
+  }
+}

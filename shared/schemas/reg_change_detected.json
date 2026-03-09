@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "REG_CHANGE_DETECTED",
+  "description": "Emitted when a regulatory source change is detected via content hash comparison.",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp", "actor", "entity_id", "correlation_id", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "type": "string", "const": "REG_CHANGE_DETECTED" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "entity_id": { "type": "integer", "description": "reg_source.id" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "payload": {
+      "type": "object",
+      "required": ["source_name", "old_hash", "new_hash", "update_id"],
+      "properties": {
+        "source_name": { "type": "string" },
+        "source_url": { "type": "string" },
+        "old_hash": { "type": "string" },
+        "new_hash": { "type": "string" },
+        "update_id": { "type": "integer" },
+        "summary": { "type": "string" },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

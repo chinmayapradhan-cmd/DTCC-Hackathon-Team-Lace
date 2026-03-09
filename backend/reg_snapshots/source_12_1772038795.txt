@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="utf-8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7K9S6RGTEK"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "G-7K9S6RGTEK", {"groups":"default","page_location":location.pathname + location.search + location.hash});</script>
+<meta name="description" content="The official title of the USA PATRIOT Act is &quot;Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism (USA PATRIOT) Act of 2001.&quot; To view this law in its entirety, click on the USA PATRIOT Act link below.USA PATRIOT Act" />
+<link rel="canonical" href="https://www.fincen.gov/resources/statutes-and-regulations/usa-patriot-act" />
+<meta property="og:site_name" content="FinCEN.gov" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.fincen.gov/resources/statutes-and-regulations/usa-patriot-act" />
+<meta property="og:title" content="FinCEN.gov" />
+<meta property="og:description" content="The official title of the USA PATRIOT Act is &quot;Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism (USA PATRIOT) Act of 2001.&quot; To view this law in its entirety, click on the USA PATRIOT Act link below.USA PATRIOT Act" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/themes/custom/fincen/favicon.ico" type="image/vnd.microsoft.icon" />
+
+  <title>USA PATRIOT Act | FinCEN.gov</title>
+  <link rel="stylesheet" media="all" href="/sites/default/files/css/css_qiW19ugSqUe-WM2WgLSI5XdSq2Zg6cDLJw_0ghYza2k.css?delta=0&amp;language=en&amp;theme=fincen&amp;include=eJxNiFsKgDAMwC5UVvBGnaujWDuxnY_bC4rgT0jCZ6jYjGXrK2niN2ESG9mwasukUEmVQmxAcufw3_gM_PLgBTM5wy58OD5MSytd-QYVUye6" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_vT8JwLkJXJXmEIZeEAXVQdogi2Uv6nuYAzWDSRXADWY.css?delta=1&amp;language=en&amp;theme=fincen&amp;include=eJxNiFsKgDAMwC5UVvBGnaujWDuxnY_bC4rgT0jCZ6jYjGXrK2niN2ESG9mwasukUEmVQmxAcufw3_gM_PLgBTM5wy58OD5MSytd-QYVUye6" />
+
+  <script src="/libraries/fontawesome/js/all.min.js?v=6.4.2" defer></script>
+<script src="/libraries/fontawesome/js/v4-shims.min.js?v=6.4.2" defer></script>
+<script src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=FinCEN&amp;siteplatform=Drupal&amp;sdor=assistance.fincen.gov&amp;pga4=G-7K9S6RGTEK" id="_fed_an_ua_tag" async></script>
+
+
+                              <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="NPLYJ-LHJA8-NDLXF-QZGTT-DGVDZ",function(){function e(){if(!r){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.appendChild(e),r=!0}}function t(e){r=!0;var n,t,a,i,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",i=(a.frameElement||a).style,i.width=0,i.height=0,i.border=0,i.display="none",o.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void 0;",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=14,window.BOOMR.url=n+"NPLYJ-LHJA8-NDLXF-QZGTT-DGVDZ";var i=document.currentScript||document.getElementsByTagName("script")[0],o=i.parentNode,r=!1,d=document.createElement("link");if(d.relList&&"function"==typeof d.relList.supports&&d.relList.supports("preload")&&"as"in d)window.BOOMR.snippetMethod="p",d.href=window.BOOMR.url,d.rel="preload",d.as="script",d.addEventListener("load",e),d.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!r)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.appendChild(d);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="einc3bix2t4be2m7fkfq-f-4ec3a1e51-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,o={"ak.v":"39","ak.cp":"1820345","ak.ai":parseInt("1211403",10),"ak.ol":"0","ak.cr":17,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"913d9e1b","ak.r":41745,"ak.a2":n,"ak.m":"","ak.n":"essl","ak.bpcip":"34.26.45.0","ak.cport":36372,"ak.gh":"23.220.104.24","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1772038795","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==C0TeIhIxc/yWnvDKEHIP+H4TZiEDzdUvwoElehG4VjUkZl6qCY+qsK6M4s6DwZNiJJEIFpRz7e43OnsMfLvwO3uvdBnY3RwERdTvJ6fRaf/TxN8jb2Uilyma6TPwQX1GCB8MawkB6k4bV72Tzum0/cUtR8gASNm93+4HfcOrkk19CStrWWwiZ4Q13r9cvPtgqI32b3uQFOG4hOcqqQ405USSsmoErDsyRgv3k33y6hk8do+F2ywpx9GM6faQfeQHCwo+/Nay+kx4jDg98xTvsgUjUanlpF6WxznZOmbh3IJhEtMLeFaz4o622rhc4HF4gMC+3w3HZG5rFi7eTm1gr5dvAO8NGa9SqEspvoz7kpDg7BiUCscl4Oo1ATBPw0eANw67BFlM2mNB0k8ZjbKAnQdtI5RQLl3ar+rEt+RaZxo=","ak.pv":"34","ak.dpoabenc":"","ak.tf":i};if(""!==t)o["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))o["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(o)},rv:function(){var e=["ak.bpcip","ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:o,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body class="path-node page-node-type-site-page">
+<a href="#main-content" class="usa-sr-only visually-hidden focusable skip-link">
+  Skip to main content
+</a>
+
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+  <div class="usa-banner">
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img class="usa-banner__header-flag" src="/libraries/uswds/dist/img/us_flag_small.png" alt="U.S. flag">
+        </div>
+        <div class="grid-col-fill tablet:grid-col-auto">
+          <p class="usa-banner__header-text">An official website of the United States government</p>
+          <p class="usa-banner__header-action" aria-hidden="true">Here’s how you know</p>
+        </div>
+        <button class="usa-accordion__button usa-banner__button"
+          aria-expanded="false" aria-controls="gov-banner">
+          <span class="usa-banner__button-text">Here’s how you know</span>
+        </button>
+      </div>
+    </header>
+    <div class="usa-banner__content usa-accordion__content" id="gov-banner" hidden>
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/libraries/uswds/dist/img/icon-dot-gov.svg" alt="Dot gov">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>The .gov means it’s official.</strong>
+            </p>
+            <p>
+              Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site.
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/libraries/uswds/dist/img/icon-https.svg" alt="Https">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>The site is secure.</strong>
+            </p>
+            <p>
+              The <strong>https://</strong> ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="usa-overlay"></div>
+
+
+
+<header class="treas-header" role="banner">
+      <div class="treas-header__wrap">
+    <div class="region region-header">
+  <div id="block-fincen-sitebranding" class="block block-system block-system-branding-block">
+  
+    
+    <div id="treas-logo-title">
+    <a href="/" title="Home" rel="home" class="navbar-brand d-flex align-items-center treas-header__title">
+              <img src="/themes/custom/fincen/logo.png" aria-label="FinCEN Seal" alt="FinCEN Seal" class="treas-header__logo"/>
+              <span class="treas-header__name">Financial Crimes Enforcement Network</span>
+          </a>
+  </div>
+</div>
+
+    <button class="usa-menu-btn" type="button">
+      <svg class="usa-icon" aria-hidden="true" focusable="false" role="img">
+        <use xlink:href="/libraries/uswds/dist/img/sprite.svg#menu"></use>
+      </svg>
+      <span class="sr-only">Menu</span>
+    </button>
+</div>
+
+  </div>
+</header>
+<div class="treas-main-nav usa-nav">
+  <div class="grid-container">
+    <div class="grid-row">
+      <div class="grid-col">
+        <button class="usa-nav__close">
+          <img src="/themes/custom/gallatin2/img/close-white.svg" alt="close" />
+        </button>
+      </div>
+    </div>
+    <nav class="grid-row" role="navigation">
+
+             <div class="grid-col-12">
+        
+  
+  
+          <ul class="usa-nav__primary treas-main-nav__list usa-accordion">
+
+    
+          <li class="usa-nav__primary-item treas-main-nav__list-item  ">
+
+                  <button class="usa-accordion__button usa-nav__link treas-main-nav__link" aria-expanded="false" aria-controls="megamenu-1">
+            <span>About FinCEN</span>
+          </button>
+        
+                    
+  
+          <ul id="megamenu-1" class="usa-nav__submenu " hidden>
+
+          
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen" class="">
+            <span>About FinCEN</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen/mission" class="">
+            <span>Mission</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen/what-we-do" class="">
+            <span>What We Do</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen/insignia" class="">
+            <span>Insignia</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen/equal-employment-opportunity" class="">
+            <span>EEO</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/about-fincen/contract-opportunities" class="">
+            <span>Contract Opportunities</span>
+          </a>
+        
+      </li>
+            </ul>
+  
+        
+      </li>
+          <li class="usa-nav__primary-item treas-main-nav__list-item  ">
+
+                  <button class="usa-accordion__button usa-nav__link treas-main-nav__link usa-current active" aria-expanded="false" aria-controls="megamenu-2">
+            <span>Resources</span>
+          </button>
+        
+                    
+  
+          <ul id="megamenu-2" class="usa-nav__submenu " hidden>
+
+          
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources" class="">
+            <span>Resources</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/advisoriesbulletinsfact-sheets" class="">
+            <span>Alerts/Advisories/Notices/ Bulletins/Fact Sheets</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/filing-information" class="">
+            <span>Bank Secrecy Act Filing Information</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/boi" class="">
+            <span>Beneficial Ownership Information Reporting</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/financial-trend-analyses" class="">
+            <span>Financial Trend Analyses</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/financial-institutions" class="">
+            <span>Financial Institutions</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/fincen-exchange" class="">
+            <span>FinCEN Exchange</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/innovation" class="">
+            <span>Innovation</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/international-programs" class="">
+            <span>International</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/law-enforcement" class="">
+            <span>Law Enforcement</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/fincen-combats-ransomware" class="">
+            <span>Ransomware</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/rre" class="">
+            <span>Residential Real Estate Reporting</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/suspicious-activity-report-sar-advisory-key-terms" class="">
+            <span>Suspicious Activity Report (SAR)</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/scams" class="">
+            <span>Scams</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/resources/fincens-legal-authorities" class="usa-current active">
+            <span>Statutes and Regulations</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/whistleblower-program" class="">
+            <span>Whistleblower Program</span>
+          </a>
+        
+      </li>
+            </ul>
+  
+        
+      </li>
+          <li class="usa-nav__primary-item treas-main-nav__list-item  ">
+
+        
+                  <a href="/resources/advisoriesbulletinsfact-sheets/advisories" class="usa-nav__link treas-main-nav__link ">
+            <span>Advisories</span>
+          </a>
+        
+      </li>
+          <li class="usa-nav__primary-item treas-main-nav__list-item  ">
+
+                  <button class="usa-accordion__button usa-nav__link treas-main-nav__link" aria-expanded="false" aria-controls="megamenu-4">
+            <span>News</span>
+          </button>
+        
+                    
+  
+          <ul id="megamenu-4" class="usa-nav__submenu " hidden>
+
+          
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news" class="">
+            <span>News</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/press-releases" class="">
+            <span>Press Releases</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/readouts" class="">
+            <span>Readouts</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/speeches" class="">
+            <span>Speeches</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/testimony" class="">
+            <span>Testimony</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/enforcement-actions" class="">
+            <span>Enforcement Actions</span>
+          </a>
+        
+      </li>
+          <li class=" usa-nav__submenu-item treas-main-nav__submenu-item ">
+
+        
+                  <a href="/news/sar-technical-bulletins" class="">
+            <span>SAR Technical Bulletins</span>
+          </a>
+        
+      </li>
+            </ul>
+  
+        
+      </li>
+              <li class="treas-main-nav__list-item treas-search-nav desktop:order-last order-first">
+        <button class="usa-accordion__button search-btn treas-main-nav__link" aria-expanded="false" aria-controls="megamenu-search">
+          <span>Search</span>
+        </button>
+      </li>
+        </ul>
+  
+
+
+
+
+       </div>
+      
+          </nav>
+  </div>
+</div>
+<div class="treas-search-menu grid-container" id="megamenu-search" hidden>
+      <div class="grid-row">
+      <div class="grid-col">
+        <div class="treas-search-menu__component">
+          <div class="region region-search-menu">
+  <div id="block-fincen-searchgovblock" class="block block-searchgov-drupal block-searchgov-block">
+  
+    
+      <div class="content">
+      
+        <form id="search_form" action="https://search.usa.gov/search" accept-charset="UTF-8" method="get"><input name="utf8" type="hidden" value="✓" />
+
+           <input type="hidden" name="affiliate" id="affiliate" value="fincen" />
+           <label for="query">Enter Search Term(s):</label>
+           <input type="text" name="query" id="query" autocomplete="off" placeholder="Enter keywords" class="usagov-search-autocomplete" />
+           <input type="submit" name="commit" value="Search" data-disable-with="Search" />
+        </form>
+    </div>
+  </div>
+
+</div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="treas-alert">
+    
+  </div>
+
+
+  <div class="region region-breadcrumb">
+  <div id="block-fincen-breadcrumbs" class="block block-system block-system-breadcrumb-block">
+  
+    
+      <div class="content">
+      <div class="treas-breadcrumb">
+  <div class="grid-container">
+    <div class="grid-row">
+      <div class="grid-col">
+        <nav aria-label="breadcrumb" class="treas-breadcrumb__nav">
+          <h2 id="system-breadcrumb" class="visually-hidden">Breadcrumb</h2>
+          <ol class="treas-breadcrumb__list">
+                      <li class="treas-breadcrumb__item" title="Home">
+                              <a href="/" class="treas-breadcrumb__link">Home</a>
+                          </li>
+                      <li class="treas-breadcrumb__item" title="Resources">
+                              <a href="/resources" class="treas-breadcrumb__link">Resources</a>
+                          </li>
+                      <li class="treas-breadcrumb__item" title="USA PATRIOT Act">
+                              USA PATRIOT Act
+                          </li>
+                    </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+
+</div>
+
+
+<main class="usa-section" id="content">
+  <div class="grid-container">
+      <div class="grid-row grid-gap">
+        <div class="grid-col-12">
+          <div data-drupal-messages-fallback class="hidden"></div>
+
+
+
+          
+        </div>
+      </div>
+
+    <div class="grid-row desktop:grid-gap-5 grid-gap">
+
+      <div id="main-content" class="region-content grid-col desktop:order-1">
+              
+  <h1 class="margin-0"><span class="treas-page-title">USA PATRIOT Act</span></h1>
+
+
+<div id="block-fincen-mainpagecontent" class="block block-system block-system-main-block">
+  
+    
+      <div class="content">
+      <article>
+
+  
+    
+
+  
+  <div>
+    <div class="clearfix row bs-2col">
+  
+
+    <div class="col-sm-2 bs-region bs-region--left">
+    <div class="block block-layout-builder block-extra-field-blocknodesite-pagecontent-moderation-control">
+  
+    
+      <div class="content">
+      
+    </div>
+  </div>
+
+  </div>
+  
+    <div class="col-sm-10 bs-region bs-region--right">
+    <div class="block block-layout-builder block-field-blocknodesite-pagebody">
+  
+    
+      <div class="content">
+      
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><img class="header-image" src="/system/files/shared/PatriotAct_large.jpg" alt="Billowing American Flag Snippet" width="807" height="200" loading="lazy"><p>The official title of the USA PATRIOT Act is "Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism (USA PATRIOT) Act of 2001." To view this law in its entirety, click on the USA PATRIOT Act link below.</p><p><a class="0" href="http://frwebgate.access.gpo.gov/cgi-bin/getdoc.cgi?dbname=107_cong_public_laws&amp;docid=f:publ056.107.pdf" target="true">USA PATRIOT Act</a></p><p>The purpose of the USA PATRIOT Act is to deter and punish terrorist acts in the United States and around the world, to enhance law enforcement investigatory tools, and other purposes, some of which include:</p><ul><li>To strengthen U.S. measures to prevent, detect and prosecute international money laundering and financing of terrorism;</li><li>To subject to special scrutiny foreign jurisdictions, foreign financial institutions, and classes of international transactions or types of accounts that are susceptible to criminal abuse;</li><li>To require all appropriate elements of the financial services industry to report potential money laundering;</li><li>To strengthen measures to prevent use of the U.S. financial system for personal gain by corrupt foreign officials and facilitate repatriation of stolen assets to the citizens of countries to whom such assets belong.</li></ul><p>Below is a brief, non-comprehensive overview of the sections of the USA PATRIOT Act that may affect financial institutions.</p></div>
+			
+    </div>
+  </div>
+<div class="views-element-container block block-views block-views-blockusa-patriot-act-block-2">
+  
+    
+      <div class="content">
+      <div><div class="uswds-accordion js-view-dom-id-be969830bd9bb7fbba46fdc09a783b045cc2931d7a99b4b4accb0135956834c1">
+  
+  
+  
+
+  
+  
+  
+
+  
+
+<div class="usa-accordion usa-accordion--bordered usa-accordion--multiselectable" data-allow-multiple="">
+
+            
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-229">
+		Section 311:    Special Measures for Jurisdictions, Financial Institutions, or International Transactions of Primary Money Laundering Concern
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-229" class="usa-accordion__content">
+	<p>This Section allows for identifying customers using correspondent accounts, including obtaining information comparable to information obtained on domestic customers and prohibiting or imposing conditions on the opening or maintaining in the U.S. of correspondent or payable-through accounts for a foreign banking institution.</p>
+
+<ul>
+	<li><a href="/resources/statutes-and-regulations/311-special-measures">Listed Rulemaking</a></li>
+</ul>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-230">
+		Section 312:    Special Due Diligence for Correspondent Accounts and Private Banking Accounts
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-230" class="usa-accordion__content">
+	<p>This Section amends the Bank Secrecy Act by imposing due diligence &amp; enhanced due diligence requirements on U.S. financial institutions that maintain correspondent accounts for foreign financial institutions or private banking accounts for non-U.S. persons.</p>
+
+<ul>
+	<li><a href="/system/files/shared/31_CFR_Part_103_312_EDD_Rule.pdf">Special Due Diligence Programs for Certain Foreign Accounts</a></li>
+</ul>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-231">
+		Section 313:    Prohibition on U.S. Correspondent Accounts with Foreign Shell Banks
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-231" class="usa-accordion__content">
+	<p>To prevent foreign shell banks, which are generally not subject to regulation and considered to present an unreasonable risk of involvement in money laundering or terrorist financing, from having access to the U.S. financial system. Banks and broker-dealers are prohibited from having correspondent accounts for any foreign bank that does not have a physical presence in any country. Additionally, they are required to take reasonable steps to ensure their correspondent accounts are not used to indirectly provide correspondent services to such banks.</p>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-232">
+		Section 314:    Cooperative Efforts to Deter Money Laundering
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-232" class="usa-accordion__content">
+	<p>Section 314 helps law enforcement identify, disrupt, and prevent terrorist acts and money laundering activities by encouraging further cooperation among law enforcement, regulators, and financial institutions to share information regarding those suspected of being involved in terrorism or money laundering.</p>
+
+<ul>
+	<li><a href="/section-314a">Section 314(a)</a></li>
+	<li><a href="/section-314b">Section 314(b)</a></li>
+</ul>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-233">
+		Section 319(b):    Bank Records Related to Anti-Money Laundering Programs
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-233" class="usa-accordion__content">
+	<p>To facilitate the government's ability to seize illicit funds of individuals and entities located in foreign countries by authorizing the Attorney General or the Secretary of the Treasury to issue a summons or subpoena to any foreign bank that maintains a correspondent account in the U.S. for records related to such accounts, including records outside the U.S. relating to the deposit of funds into the foreign bank. This Section also requires U.S. banks to maintain records identifying an agent for service of legal process for its correspondent accounts.</p>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-234">
+		Section 325:    Concentration Accounts at Financial Institutions
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-234" class="usa-accordion__content">
+	<p>Allows the Secretary of the Treasury to issue regulations governing maintenance of concentration accounts by financial institutions to ensure such accounts are not used to obscure the identity of the customer who is the direct or beneficial owner of the funds being moved through the account.</p>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-235">
+		Section 326:    Verification of Identification
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-235" class="usa-accordion__content">
+	<p>Prescribes regulations establishing minimum standards for financial institutions and their customers regarding the identity of a customer that shall apply with the opening of an account at the financial institution.</p>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-236">
+		Section 351:    Amendments Relating to Reporting of Suspicious Activities
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-236" class="usa-accordion__content">
+	<p>This Section expands immunity from liability for reporting suspicious activities and expands prohibition against notification to individuals of SAR filing. No officer or employee of federal, state, local, tribal, or territorial governments within the U.S., having knowledge that such report was made may disclose to any person involved in the transaction that it has been reported except as necessary to fulfill the official duties of such officer or employee.</p>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-237">
+		Section 352:    Anti-Money Laundering Programs
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-237" class="usa-accordion__content">
+	<p>Requires financial institutions to establish anti-money laundering programs, which at a minimum must include: the development of internal policies, procedures and controls; designation of a compliance officer; an ongoing employee training program; and an independent audit function to test programs.</p>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-238">
+		Section 356:    Reporting of Suspicious Activities by Securities Brokers and Dealers; Investment Company Study
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-238" class="usa-accordion__content">
+	<p>Required the Secretary to consult with the Securities Exchange Commission and the Board of Governors of the Federal Reserve to publish proposed regulations in the Federal Register before January 1, 2002, requiring brokers and dealers registered with the Securities Exchange Commission to submit suspicious activity reports under the Bank Secrecy Act.</p>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-239">
+		Section 359:    Reporting of Suspicious Activities by Underground Banking Systems
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-239" class="usa-accordion__content">
+	<p>This amends the BSA definition of money transmitter to ensure that informal/underground banking systems are defined as financial institutions and are thus subject to the BSA.</p>
+
+</div>
+
+          
+                      
+        
+        
+        
+<h4 class="usa-accordion__heading">
+	<button class="usa-accordion__button" type="button" aria-expanded="false" aria-controls="acc-usa_patriot_act-240">
+		Section 362:    Establishment of Highly Secure Network
+	</button>
+</h4>
+<div id="acc-usa_patriot_act-240" class="usa-accordion__content">
+	<p>Requires FinCEN to establish a highly secure network to facilitate and improve communication between FinCEN and financial institutions to enable financial institutions to file BSA reports electronically and permit FinCEN to provide financial institutions with alerts.</p>
+
+</div>
+
+  </div>
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+
+  </div>
+  
+</div>
+
+  </div>
+
+</article>
+
+    </div>
+  </div>
+
+
+      </div>
+
+            <aside class="desktop:grid-col-3 desktop:order-0 desktop:margin-top-0 margin-top-3">
+              
+
+  
+  
+        <ul  class="usa-sidenav">
+    
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources">
+          <span>Resources</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--collapsed">
+        <a href="/resources/advisoriesbulletinsfact-sheets">
+          <span>Alerts/Advisories/Notices/ Bulletins/Fact Sheets</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--collapsed">
+        <a href="/resources/filing-information">
+          <span>Bank Secrecy Act Filing Information</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/boi">
+          <span>Beneficial Ownership Information Reporting</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources/financial-trend-analyses">
+          <span>Financial Trend Analyses</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--collapsed">
+        <a href="/resources/financial-institutions">
+          <span>Financial Institutions</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources/fincen-exchange">
+          <span>FinCEN Exchange</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--collapsed">
+        <a href="/resources/innovation">
+          <span>Innovation</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--collapsed">
+        <a href="/resources/international-programs">
+          <span>International</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--collapsed">
+        <a href="/resources/law-enforcement">
+          <span>Law Enforcement</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources/fincen-combats-ransomware">
+          <span>Ransomware</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/rre">
+          <span>Residential Real Estate Reporting</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--collapsed">
+        <a href="/resources/suspicious-activity-report-sar-advisory-key-terms">
+          <span>Suspicious Activity Report (SAR)</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources/scams">
+          <span>Scams</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--expanded menu-item--active-trail">
+        <a href="/resources/fincens-legal-authorities" class="usa-current">
+          <span>Statutes and Regulations</span>
+        </a>
+
+                    
+  
+        <ul class="usa-sidenav__sublist">
+    
+          
+      <li  class="menu-item usa-sidenav__item menu-item--collapsed">
+        <a href="/resources/statutes-and-regulations/bank-secrecy-act">
+          <span>Bank Secrecy Act</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--collapsed">
+        <a href="/resources/statutes-regulations/chapter-x">
+          <span>Chapter X</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--collapsed">
+        <a href="/resources/statutes-regulations/federal-register-notices">
+          <span>Federal Register Notices</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources/statutes-regulations/administrative-rulings">
+          <span>Administrative Rulings</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources/statutes-regulations/guidance">
+          <span>Guidance</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item menu-item--expanded menu-item--active-trail">
+        <a href="/resources/statutes-and-regulations/usa-patriot-act" class="usa-current">
+          <span>USA PATRIOT Act</span>
+        </a>
+
+                    
+  
+        <ul class="usa-sidenav__sublist">
+    
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources/section-314a">
+          <span>Section 314(a)</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources/section-314b">
+          <span>Section 314(b)</span>
+        </a>
+
+              </li>
+      </ul>
+    
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources/statutes-and-regulations/special-measures">
+          <span>Special Measures</span>
+        </a>
+
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/resources/statutes-and-regulations/cdd-final-rule">
+          <span>CDD Final Rule</span>
+        </a>
+
+              </li>
+      </ul>
+    
+              </li>
+          
+      <li  class="menu-item usa-sidenav__item">
+        <a href="/whistleblower-program">
+          <span>Whistleblower Program</span>
+        </a>
+
+              </li>
+      </ul>
+    
+
+
+<div class="views-element-container block block-views block-views-blockcontent-type-site-page-sidebar-block" id="block-fincen-views-block-content-type-site-page-sidebar-block">
+  
+    
+      <div class="content">
+      <div><div class="js-view-dom-id-6ed12b41c855964b462b0752475d4f3988490ebeb212b1fb157cab750583c427">
+  
+  
+  
+
+  
+  
+  
+
+      <div class="views-row"><div class="views-field views-field-field-content-sidebar fincen-sidebar-callout"><div class="field-content">
+	<div class="padding-top-2 field field--name-field-header field--type-string field--label-visually_hidden">
+		<div class="field__label visually-hidden">Header</div>
+									<div class="field__item">QUICK LINKS</div>
+							</div>
+
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><ul><li><a href="/system/files/shared/leinfosharing.pdf">314(a) Information Sharing List</a></li><li><a href="/system/files/shared/314afactsheet.pdf">314(a) Facts and Figures</a></li><li><a href="/system/files/shared/314bfactsheet.pdf">314(b) Fact Sheet</a></li><li><a href="https://ois.fincen.gov/accessrequest/">314(b) Registration Forms</a></li><li><a href="/resources/statutes-regulations/guidance">BSA Guidance</a></li><li><a href="/what-bsa-data">BSA Data</a></li><li><a href="/regulatory-efficiency-and-effectiveness">BSA Regulatory Efficiency and Effectiveness Initiative</a></li><li><a href="/resources/statutes-regulations/chapter-x">Chapter X Main Page</a></li></ul></div>
+			</div></div></div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+
+
+        </aside>
+      
+
+          
+        </div>
+      </div>
+
+    </main>
+
+
+<footer class="usa-footer usa-footer--medium" role="contentinfo">
+    <div class="usa-footer__primary-section">
+      <div class="grid-container">
+        <div class="grid-row grid-gap">
+                  <div class="tablet:grid-col-2">
+            <div class="region region-footer-left">
+  <div id="block-fincen-fincenlogo" class="block block-block-content block-block-content7de02cee-9d19-4eaf-b9e8-09e78d3d0769">
+  
+    
+      <div class="content">
+      
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="footer-logo"><span><img src="/themes/custom/fincen/logo.png" alt="Financial Crimes Enforcement Network seal" width="400" height="400" loading="lazy"></span></div></div>
+			
+    </div>
+  </div>
+
+</div>
+
+          </div>
+                          <div class="margin-left-auto tablet:grid-col-10">
+            <div class="region region-footer-right">
+  <div id="block-fincen-additionalfooterlinks" class="block block-block-content block-block-content3dffd735-ca66-4048-bb21-1350ad4b7564">
+  
+    
+      <div class="content">
+      
+						<div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><style type="text/css">.icons-footer {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+.icons-footer a {
+    display: block;
+}
+.icon-footer-sm {
+    width: 35px;
+    height: 35px;
+    margin: 0 5px;
+}
+</style><div class="col-xl-9 col-lg-9 col-md-9 col-xl-offset-3 col-lg-offset-3 col-md-offset-3" id="additional-footer-links"><p><a href="/contact">Contact</a> • <a href="https://service.govdelivery.com/accounts/USFINCEN/subscriber/new">Subscribe to FinCEN News Updates</a></p><p><a href="/careers/careers-fincen">Careers</a> • <a href="/freedom-information-act-foia-and-guide-accessing-fincen-information">Freedom of Information Act (FOIA)</a> • <a href="/site-policies-and-notices">Site Policies and Notices</a></p><p><a href="https://www.treasury.gov/">Treasury.gov</a> • <a href="https://www.irs.gov/">IRS.gov</a> • <a href="https://www.regulations.gov/">Regulations.gov</a> • <a href="https://www.usa.gov/">USA.gov</a> • <a href="https://vote.gov/">Vote.gov</a></p><div class="icons-footer" aria-label="Social Media Footer Icons" role="img"><a href="https://www.facebook.com/fincentreasury" rel="noopener nofollow"><img class="icon-footer-sm" src="/system/files/shared/facebook.svg" alt="Facebook Icon" width="40" height="40" loading="lazy"></a><a href="https://www.linkedin.com/company/fincen" rel="noopener nofollow"><img class="icon-footer-sm" src="/system/files/shared/linkedin.svg" alt="Linkedin Icon" width="40" height="40" loading="lazy"></a><a href="https://twitter.com/FinCENnews" rel="noopener nofollow"><img class="icon-footer-sm" src="/system/files/shared/x.svg" alt="X Icon" width="150" height="150" loading="lazy"></a></div></div></div>
+			
+    </div>
+  </div>
+
+</div>
+
+          </div>
+                </div>
+      </div>
+    </div>
+  </footer>
+
+  </div>
+
+
+<script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/7681","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"google_analytics":{"account":"G-7K9S6RGTEK","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackUrlFragments":true},"data":{"extlink":{"extTarget":true,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":false,"extNofollow":false,"extTitleNoOverride":true,"extNoreferrer":true,"extFollowNoOverride":false,"extClass":"ext","extLabel":"(link is external)","extImgClass":false,"extSubdomains":true,"extExclude":"(.\\.gov|.mil)","extInclude":"","extCssExclude":"","extCssInclude":".usa-banner .treas-mini-banner .usa-nav .main-content .usa-footer","extCssExplicit":"","extAlert":true,"extAlertText":"You are going to a web site that FinCEN does not control and whose privacy policies may differ.","extHideIcons":false,"mailtoClass":"mailto","telClass":"0","mailtoLabel":"(link sends email)","telLabel":"(link is a phone number)","extUseFontAwesome":true,"extIconPlacement":"append","extPreventOrphan":false,"extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":[],"extExcludeNoreferrer":""}},"user":{"uid":0,"permissionsHash":"c0044724860903b85303c4a562af58de246a06d4e6349b3b5bc0f6cef5dca827"}}</script>
+<script src="/sites/default/files/js/js_wfxvqTMjvFuGODhOSsdV9SAkuivYOVgAHO1Be-FZsDs.js?scope=footer&amp;delta=0&amp;language=en&amp;theme=fincen&amp;include=eJx9ikEOAkEIBD9EhsQPbXCGQSILRthVf-_Bi9Horauq-V6mfsZx3S5kjV8IU72zo1gcyWCGF904Y2V82y13-ddannQFITMq9QNSJleCRIjxQk72KO2JnwK2nDwk9uXr-rO0PvwJPRNQ7Q"></script>
+
+</body>
+</html>

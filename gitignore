@@ -1,0 +1,63 @@
+# .gitignore
+#
+#   This file specifies intentionally untracked files that Git should ignore.
+#
+#   Alternatively, see the collection of .gitignore templates
+#       https://github.com/github/gitignore
+
+# macOS-specific
+.DS_Store
+
+# Build directories
+dist/
+dist
+site
+html
+build/
+
+# Virtual environments
+venv/
+venv
+.venv
+.env
+
+# Miscellaneous
+.idea/
+.idea
+.vscode/
+.vscode
+
+# Python directories
+__pycache__/
+__pycache__
+*.pyc
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+*.egg
+*.tmp
+.pytest_cache
+.pythonlibs/
+
+# Node/Frontend
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# MSFT Office
+~$*.*
+
+# Editor temps
+*.swp
+*.swo
+*~
+/scripts/*.log

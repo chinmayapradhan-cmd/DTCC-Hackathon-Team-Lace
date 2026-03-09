@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RULE_UPDATE_APPROVED",
+  "description": "Emitted when a proposed rule update is approved.",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp", "actor", "entity_id", "correlation_id", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "type": "string", "const": "RULE_UPDATE_APPROVED" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "entity_id": { "type": "integer", "description": "rule.id" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "payload": {
+      "type": "object",
+      "required": ["approval_id", "rule_name", "new_version", "approved_by"],
+      "properties": {
+        "approval_id": { "type": "integer" },
+        "rule_name": { "type": "string" },
+        "new_version": { "type": "string" },
+        "approved_by": { "type": "string" },
+        "comment": { "type": "string" }
+      }
+    }
+  }
+}

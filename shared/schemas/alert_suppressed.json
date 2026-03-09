@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ALERT_SUPPRESSED",
+  "description": "Emitted when an alert is suppressed (false positive or duplicate).",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp", "actor", "customer_id", "correlation_id", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "type": "string", "const": "ALERT_SUPPRESSED" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "customer_id": { "type": "integer" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "payload": {
+      "type": "object",
+      "required": ["alert_id", "suppression_reason"],
+      "properties": {
+        "alert_id": { "type": "integer" },
+        "suppression_reason": { "type": "string", "enum": ["FALSE_POSITIVE", "DUPLICATE", "BELOW_THRESHOLD", "MANUAL"] },
+        "suppressed_by": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# FATF AML Recommendations Update 2026
+
+## Section 1: Customer Due Diligence
+All financial institutions must implement enhanced KYC procedures for high-risk customers.
+Beneficial ownership verification is now mandatory for all corporate accounts.
+
+## Section 2: Sanctions Screening
+OFAC SDN list screening must be performed in real-time.
+New threshold: 0.75 matching score triggers manual review.
+
+## Section 3: Transaction Monitoring
+Suspicious activity reports must be filed within 24 hours.
+Structuring detection threshold lowered to $8,000.
+
+## Section 4: Governance Framework
+Compliance officers must report directly to the board.
+Annual AML risk assessment is mandatory.
+
+Keywords: anti-money laundering, sanctions, compliance, reporting

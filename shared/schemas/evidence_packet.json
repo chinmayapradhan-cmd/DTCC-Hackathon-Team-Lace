@@ -1,0 +1,149 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EvidencePacket",
+  "description": "Complete auditable evidence packet for a customer, aggregating all compliance artifacts.",
+  "type": "object",
+  "required": ["packet_id", "customer", "generated_at", "generated_by", "documents", "transactions", "alerts", "rules_fired", "approvals", "audit_logs", "timeline"],
+  "properties": {
+    "packet_id": { "type": "string", "format": "uuid" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "generated_by": { "type": "string" },
+    "customer": {
+      "type": "object",
+      "required": ["id", "name", "country", "risk_score", "kyc_status"],
+      "properties": {
+        "id": { "type": "integer" },
+        "name": { "type": "string" },
+        "country": { "type": "string" },
+        "risk_score": { "type": "number" },
+        "kyc_status": { "type": "string" },
+        "created_at": { "type": "string", "format": "date-time" },
+        "ubo_relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "owner_name": { "type": "string" },
+              "owner_type": { "type": "string" },
+              "ownership_pct": { "type": "number" }
+            }
+          }
+        }
+      }
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "doc_type": { "type": "string" },
+          "file_path": { "type": "string" },
+          "checksum": { "type": "string" },
+          "extracted_json": { "type": "object" },
+          "confidence_json": { "type": "object" },
+          "created_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "transactions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "counterparty": { "type": "string" },
+          "direction": { "type": "string" },
+          "amount": { "type": "number" },
+          "currency": { "type": "string" },
+          "timestamp": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "alerts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "typology": { "type": "string" },
+          "severity": { "type": "string" },
+          "status": { "type": "string" },
+          "rule_id": { "type": "integer" },
+          "evidence_json": { "type": "object" },
+          "created_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "rules_fired": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule_id": { "type": "integer" },
+          "rule_name": { "type": "string" },
+          "rule_type": { "type": "string" },
+          "version": { "type": "string" },
+          "params_json": { "type": "object" }
+        }
+      }
+    },
+    "approvals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "artifact_type": { "type": "string" },
+          "proposed_by": { "type": "string" },
+          "approved_by": { "type": "string" },
+          "status": { "type": "string" },
+          "comment": { "type": "string" },
+          "created_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "audit_logs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "actor": { "type": "string" },
+          "action": { "type": "string" },
+          "object_type": { "type": "string" },
+          "object_id": { "type": "integer" },
+          "metadata_json": { "type": "object" },
+          "created_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["timestamp", "event_type", "description"],
+        "properties": {
+          "timestamp": { "type": "string", "format": "date-time" },
+          "event_type": { "type": "string" },
+          "description": { "type": "string" },
+          "details": { "type": "object" }
+        }
+      }
+    },
+    "copilot_citations": {
+      "type": "array",
+      "description": "Optional GenAI copilot citations used during investigation.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string" },
+          "response_summary": { "type": "string" },
+          "model": { "type": "string" },
+          "timestamp": { "type": "string", "format": "date-time" },
+          "confidence": { "type": "number" }
+        }
+      }
+    }
+  }
+}

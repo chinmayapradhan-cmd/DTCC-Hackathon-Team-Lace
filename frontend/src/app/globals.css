@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --font-ubuntu: "Ubuntu", ui-sans-serif, system-ui, sans-serif;
+
+  --color-bg: #F7F8FA;
+  --color-surface: #FFFFFF;
+  --color-border: #E5E7EB;
+  --color-text-primary: #1F2937;
+  --color-text-secondary: #4B5563;
+  --color-text-muted: #9CA3AF;
+  --color-accent: #0D9488;
+  --color-accent-dark: #0F766E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-ubuntu);
+    background-color: var(--color-bg);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100vh;
+    background: var(--color-bg);
+  }
+
+  h1 { font-size: 1.5rem; line-height: 2rem; font-weight: 700; }
+  h2 { font-size: 1.25rem; line-height: 1.75rem; font-weight: 600; }
+  h3 { font-size: 1rem; line-height: 1.5rem; font-weight: 500; }
+}
+
+@layer components {
+  .glass {
+    background: #FFFFFF;
+    border: 1px solid var(--color-border);
+  }
+
+  .glass-strong {
+    background: #FFFFFF;
+    border: 1px solid var(--color-border);
+  }
+
+  .glass-header {
+    background: linear-gradient(180deg, #FFFFFF 0%, #FAFBFC 100%);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.03);
+  }
+
+  .glass-card {
+    background: #FFFFFF;
+    border: 1px solid var(--color-border);
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.03);
+  }
+
+  .glass-card:hover {
+    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.06), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 16px -4px rgba(13, 148, 136, 0.25);
+  }
+
+  .tab-content-enter {
+    animation: tabFadeIn 0.2s ease-out;
+  }
+
+  .skeleton-pulse {
+    background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+}
+
+@keyframes tabFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

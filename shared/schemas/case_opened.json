@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CASE_OPENED",
+  "description": "Emitted when a new investigation case is opened for a customer.",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp", "actor", "customer_id", "correlation_id", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "type": "string", "const": "CASE_OPENED" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "customer_id": { "type": "integer" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "payload": {
+      "type": "object",
+      "required": ["case_id", "priority", "linked_alert_ids"],
+      "properties": {
+        "case_id": { "type": "integer" },
+        "priority": { "type": "string", "enum": ["LOW", "MED", "HIGH"] },
+        "linked_alert_ids": {
+          "type": "array",
+          "items": { "type": "integer" }
+        },
+        "assigned_to": { "type": "string" }
+      }
+    }
+  }
+}

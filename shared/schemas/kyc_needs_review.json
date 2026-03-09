@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "KYC_NEEDS_REVIEW",
+  "description": "Emitted when a customer fails one or more KYC checks and requires manual review.",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp", "actor", "customer_id", "correlation_id", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "type": "string", "const": "KYC_NEEDS_REVIEW" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "customer_id": { "type": "integer" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "payload": {
+      "type": "object",
+      "required": ["risk_score", "failed_checks", "reason"],
+      "properties": {
+        "risk_score": { "type": "number" },
+        "failed_checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "rule_name": { "type": "string" },
+              "rule_version": { "type": "string" },
+              "result": { "type": "string" },
+              "details": { "type": "string" }
+            }
+          }
+        },
+        "reason": { "type": "string" },
+        "flagged_fields": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

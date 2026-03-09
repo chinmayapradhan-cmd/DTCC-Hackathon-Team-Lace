@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ALERT_CLUSTERED",
+  "description": "Emitted when an alert is grouped with related alerts into a cluster.",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp", "actor", "customer_id", "correlation_id", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "type": "string", "const": "ALERT_CLUSTERED" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "actor": { "type": "string" },
+    "customer_id": { "type": "integer" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "payload": {
+      "type": "object",
+      "required": ["alert_id", "cluster_alerts", "cluster_reason"],
+      "properties": {
+        "alert_id": { "type": "integer" },
+        "cluster_alerts": {
+          "type": "array",
+          "items": { "type": "integer" }
+        },
+        "cluster_reason": { "type": "string" },
+        "shared_typology": { "type": "string" }
+      }
+    }
+  }
+}
